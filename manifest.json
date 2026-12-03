@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T04:21:22Z",
+  "generated": "2026-12-03T04:24:41Z",
   "choirs": [
     {
       "name": "JH Boys",
@@ -75,6 +75,15 @@
           "children": [
             {
               "type": "file",
+              "name": "Accompaniment.mp3",
+              "path": "files/1-ZBLoudXH34iuNkLb6SqEPaOnYAlZQ-T.mp3",
+              "kind": "audio",
+              "id": "1-ZBLoudXH34iuNkLb6SqEPaOnYAlZQ-T",
+              "md5": "b286a9a6986603d9e5fa6bf7bd9330f0",
+              "peaks": "AAAAAAAAADG7b2Zybn12hdhoW16SY3On2daubLGbcmSlzoaTq+iNk+dzX09kVHaIr1VoU99QcVqmQ2tJv1RvQ75NfFHCYW5Hx1J0R6dojLi0SWhWrkt2W65hYV3PX4Bos1B8Ub9XdUiuT3Nkwq5rXbFYebrPdnOEn2hsYnKKeqFjTUJSc2WJr1KAsLygs4mzaXVo1TtdTp1He069aHRTsUeVaaZPelbKYmpZsG1/XrJWZk++Um1MoWmGZMKmgXXJa4RjuE6FSL1pgXKrZZ6ay3BxWVdVu/XAjnZyj3WXkpOAZ0DgQktMoEBwRZSvZGChW0pQtltjb6dqWFnKZFm94J9kdXquZWtWxWaTYqpQbXjaVJd02mimuqqqel/Nr7Kj6nubls+gfWm7Z3hm9ebHt3m5f5Bg0WSkp59wfWrFoHpduHGWbtmKf17DsJd3t6uaptd2cnbEgKLD51VvdLexioXUX5HGzOJ0Vq+Mg4LKq8Kz4GmytKjIhnSbcIF/raHTyq/CoXLPr97hxIrUfn14cXFsgVpcb2WTbf9gHAMCAQAAAAAA"
+            },
+            {
+              "type": "file",
               "name": "Alto - A Christmas Call to Worship .mp3",
               "path": "files/18QLwOhAOYxiVs2QEmfYdTgrKXgkZ_Dly.mp3",
               "kind": "audio",
@@ -108,6 +117,15 @@
               "id": "15q-Ti6qSRaguoaj1hYpuvgfcHoLthsJf",
               "md5": "4512de0a9fd88ca3579278744f054ee2",
               "peaks": "roxtXl9obm5yu2JSVHpZdJG/pJBeoFCXYpVnr32cXMJ2vWlOSk5aUXSInZ2ZgrurgH7HmIJ5sX98WKp6pXrHh42CtJCMiJmFuqPSuJq4VrFrt5S8paGY4pmdr65+joblmqaGsZuYs63Qo5WumKPZwKeKmEzDkqF/mLOYfVpwZnRzhZ5hd5yof5GCpsXBz7KClJ+6tr6fpdWchW3GpaqF1sO0h9nOiaO7sIt+qMu7s6nFqsvctqa3tbidm8vbg7+YvpjPisbDkbDdt8itqWxoUkxCqMmbe2FlZmp6gJqlcIaTw5JpUaydj3ew2pJ8s4S6naqUfZ7Yw5Gewq60z7zZtLLz6MKzq9Oku6W/npOHx8nIeeTMuLS9yc3H4Jupr7mSjKnHnKqdq3B2alW8tYmGu9/F+KC/yKu0y6qrusy/vZboq8+cu5yVnLq5lJiwoaO1wazKwrvYzMav/8SyqeLDtJvLsqe5scKqmvnRoKHNw8bNsry9qfTKm6Lv3ZfNxcrC5ca/qpmTrbabf+ax26200MCrspelxdeqs9GNNQ4EAgEAAAAA"
+            },
+            {
+              "type": "file",
+              "name": "Vocals Only.mp3",
+              "path": "files/1VBbqIltqsHM4yt3piGzEKCvwISPpEhZl.mp3",
+              "kind": "audio",
+              "id": "1VBbqIltqsHM4yt3piGzEKCvwISPpEhZl",
+              "md5": "526460c0b86629471a72fd5744fa0649",
+              "peaks": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACSHyicF6Zc2GLpnl4X3RaSzV3jGpZc5SWor5uT0dqgGSIpsyzg3Z+woWemaJ2kH6dcZGirJCVgmagooS4gXOgjJbTqq2kf4NkVJtyqHtFi1RORlVVVUMeAgAAAAAAAASFmJnJnmqic4B/eFnCqVFMdIGqcaeyl5dgf0+OraNrRpyKkGhbo8WEx9CJXnR8bUt9coCLuJaOpnaKg4SdpGaCWwcCAAAAAAAAAAAAAAAAAGBgTV1myIRST3NvX1Z+dENikWOjV4ZzYDasVEKVgKeLQvvkjVPhw5FY052coVeJYy/ctYk10cyQTt3HoKZecKh6aWBvbXNliW0wBQIAAAAAAASyn6S7WK9+gr7LoKWTV48/vIOlqZOflYGJdGBjVUlVMqCeyn3LqLXF0sq7iaWXsNT/17GnqZOVlKt9nr5+pK62yc+5wqi4kGaxvpHDnpGy3ai7oK2lrY0h3OXW1c2vvbG5wc7S4LO3tIUGAgAAAAAAAAAA"
             }
           ]
         },
@@ -544,6 +562,15 @@
           "children": [
             {
               "type": "file",
+              "name": "Accompaniment.mp3",
+              "path": "files/1mQ_0F4z0ESkld0tG3U-f2pVyBdiVVAfe.mp3",
+              "kind": "audio",
+              "id": "1mQ_0F4z0ESkld0tG3U-f2pVyBdiVVAfe",
+              "md5": "b286a9a6986603d9e5fa6bf7bd9330f0",
+              "peaks": "AAAAAAAAADG7b2Zybn12hdhoW16SY3On2daubLGbcmSlzoaTq+iNk+dzX09kVHaIr1VoU99QcVqmQ2tJv1RvQ75NfFHCYW5Hx1J0R6dojLi0SWhWrkt2W65hYV3PX4Bos1B8Ub9XdUiuT3Nkwq5rXbFYebrPdnOEn2hsYnKKeqFjTUJSc2WJr1KAsLygs4mzaXVo1TtdTp1He069aHRTsUeVaaZPelbKYmpZsG1/XrJWZk++Um1MoWmGZMKmgXXJa4RjuE6FSL1pgXKrZZ6ay3BxWVdVu/XAjnZyj3WXkpOAZ0DgQktMoEBwRZSvZGChW0pQtltjb6dqWFnKZFm94J9kdXquZWtWxWaTYqpQbXjaVJd02mimuqqqel/Nr7Kj6nubls+gfWm7Z3hm9ebHt3m5f5Bg0WSkp59wfWrFoHpduHGWbtmKf17DsJd3t6uaptd2cnbEgKLD51VvdLexioXUX5HGzOJ0Vq+Mg4LKq8Kz4GmytKjIhnSbcIF/raHTyq/CoXLPr97hxIrUfn14cXFsgVpcb2WTbf9gHAMCAQAAAAAA"
+            },
+            {
+              "type": "file",
               "name": "Alto - A Christmas Call to Worship .mp3",
               "path": "files/11_Gjvjnh_bK1fZB5sYkn5rB6QhqRb_Hh.mp3",
               "kind": "audio",
@@ -577,6 +604,15 @@
               "id": "1g0AwHZluQXxPtQBIl9Xt0O4wXqXumGCU",
               "md5": "4512de0a9fd88ca3579278744f054ee2",
               "peaks": "roxtXl9obm5yu2JSVHpZdJG/pJBeoFCXYpVnr32cXMJ2vWlOSk5aUXSInZ2ZgrurgH7HmIJ5sX98WKp6pXrHh42CtJCMiJmFuqPSuJq4VrFrt5S8paGY4pmdr65+joblmqaGsZuYs63Qo5WumKPZwKeKmEzDkqF/mLOYfVpwZnRzhZ5hd5yof5GCpsXBz7KClJ+6tr6fpdWchW3GpaqF1sO0h9nOiaO7sIt+qMu7s6nFqsvctqa3tbidm8vbg7+YvpjPisbDkbDdt8itqWxoUkxCqMmbe2FlZmp6gJqlcIaTw5JpUaydj3ew2pJ8s4S6naqUfZ7Yw5Gewq60z7zZtLLz6MKzq9Oku6W/npOHx8nIeeTMuLS9yc3H4Jupr7mSjKnHnKqdq3B2alW8tYmGu9/F+KC/yKu0y6qrusy/vZboq8+cu5yVnLq5lJiwoaO1wazKwrvYzMav/8SyqeLDtJvLsqe5scKqmvnRoKHNw8bNsry9qfTKm6Lv3ZfNxcrC5ca/qpmTrbabf+ax26200MCrspelxdeqs9GNNQ4EAgEAAAAA"
+            },
+            {
+              "type": "file",
+              "name": "Vocals Only.mp3",
+              "path": "files/1-TGIDXoOaq4ZqfQkg5ZnUzgInFEiyWK0.mp3",
+              "kind": "audio",
+              "id": "1-TGIDXoOaq4ZqfQkg5ZnUzgInFEiyWK0",
+              "md5": "526460c0b86629471a72fd5744fa0649",
+              "peaks": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACSHyicF6Zc2GLpnl4X3RaSzV3jGpZc5SWor5uT0dqgGSIpsyzg3Z+woWemaJ2kH6dcZGirJCVgmagooS4gXOgjJbTqq2kf4NkVJtyqHtFi1RORlVVVUMeAgAAAAAAAASFmJnJnmqic4B/eFnCqVFMdIGqcaeyl5dgf0+OraNrRpyKkGhbo8WEx9CJXnR8bUt9coCLuJaOpnaKg4SdpGaCWwcCAAAAAAAAAAAAAAAAAGBgTV1myIRST3NvX1Z+dENikWOjV4ZzYDasVEKVgKeLQvvkjVPhw5FY052coVeJYy/ctYk10cyQTt3HoKZecKh6aWBvbXNliW0wBQIAAAAAAASyn6S7WK9+gr7LoKWTV48/vIOlqZOflYGJdGBjVUlVMqCeyn3LqLXF0sq7iaWXsNT/17GnqZOVlKt9nr5+pK62yc+5wqi4kGaxvpHDnpGy3ai7oK2lrY0h3OXW1c2vvbG5wc7S4LO3tIUGAgAAAAAAAAAA"
             }
           ]
         },

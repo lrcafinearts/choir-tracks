@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T16:20:50Z",
+  "generated": "2026-12-15T09:24:12Z",
   "choirs": [
     {
       "name": "JH Boys",
@@ -3608,6 +3608,15 @@
               "children": [
                 {
                   "type": "file",
+                  "name": "My Soul's Been Anchored in The Lord (Hogan, ad. Eklund) Bass 2.mp3",
+                  "path": "files/1EpcgnDH1VRcoklJfvAVbeth099q0EDWJ.mp3",
+                  "kind": "audio",
+                  "id": "1EpcgnDH1VRcoklJfvAVbeth099q0EDWJ",
+                  "md5": "3deecb867dedba353948a8fac61f65ad",
+                  "peaks": "Prv+h45jAP/omhUAAABmdoB2foGHhAcCTgQBaXmHd6l9h2uEfZd/d3Z5gYKLeH2Nh5d7hmhsj3lxdnBxdYF9foCHj4udjpCIfoOInXqAdHqHgn11dnR1fnTG0/lykIyJS4J/oqKblrmFdYCde4F0gHiFbH5+wnFsrHF/eXyFbXx8eG1ne29+jH94fo6UdHdbZF5yjo2MeZKIYniDamshXXx3lXqejIecdm18jI5zfW2JlqijmtBzfaR3f3l4eWh8Z5G8b3d4rXJ/c3uGbIJ4Z2tyeIZyjHuBmnqRb212OFOAeISWgX+Ha3h/aWwgaX6clYGJenWRdHOGjo1EenKZqJOYo9NvfJ17iHt0fGh3d3K3aG6nhnZ+ioN2g4R2YXB4bISDmYR9i2uRdGd5Xmd3a3RgZmhrf1J8amduS8Hayb23lVyNa15wWnJJZ3BpZWprcE9mU2p/Tr3Yy7+4ln2eobRuWWdHcmlbb21wdE53Zn1ZVVlfbWtTbFBrjUJsW2ogfIB2dnhxjnqTJ3eBglJ+v3ijmJKTe5qMjJqIiHwyCAIBAAAA"
+                },
+                {
+                  "type": "file",
                   "name": "My Soul_s Been Anchored in The Lord (Hogan, ad. Eklund) Accompaniment.mp3",
                   "path": "files/1wjHlyZEjZm-E_jsPOdfPsKJiPbfeeGgH.mp3",
                   "kind": "audio",
@@ -3623,15 +3632,6 @@
                   "id": "1vio7ObazDWgwThogCxNzgrs8zbRGACMi",
                   "md5": "d9fd67991d789a760312b7dec6922a5f",
                   "peaks": "zN/hp4f+VQEA/5I4AABfam9jaWlwgGQIbAVqgmWdbLmadH15k3OBg2t3g5tygJBpepBqfm68oWmdZpVonoJxsWzAo3FucLDEc59od3OaqXOIcpZkF24PCmhnamqof4SecXJ3nomPlbKOkJZ3poWNroWbgo3RdJqUqaiCiYOdgoWPkJx/mXyHkYKIkoOld5Kfg6KWxJ6Gk4mPhY6Xh3mBqc+Sj5mWjZq8dHOifYaYbWZ7oHqPm5+traJ6oouLlI2Xg7CSiYiSn6mVkoibg5eFjpiJj46ckYuGonymfZaagaGan5ealJiYhYGNonyRqKeekoSVmZyObGyigYqMaml1lYCSmqOlja95soaNmI2nhc2OdKKQpaKNlY2hhHiIjZCAmn+GjYmMpYKyf3WEiXJ9eX+ChYJ3enx8c3N8a7uxqK+ppa+GioiUg26NdX+OdodthnOLg457aKXGmauqnLG6qpR6gYqEfHuRcYh1hXKKfHJ7mGx5iYB8dYp6d4uCe3dmmLOTlp6Nm5ylhWqZkGp3poHPjoKikI6Yj492jXAbBAEAAAAA"
-                },
-                {
-                  "type": "file",
-                  "name": "My Soul_s Been Anchored in The Lord (Hogan, ad. Eklund) Bass 2.mp3",
-                  "path": "files/1Sw4Gru7NfhafyqtEv_vfJg5oCuKFKbAA.mp3",
-                  "kind": "audio",
-                  "id": "1Sw4Gru7NfhafyqtEv_vfJg5oCuKFKbAA",
-                  "md5": "fe5cf8388e3c68a6c519a335c8a837c5",
-                  "peaks": "zN/hp4j/VQEA/KKYAQBbVmJeWl9kcgpdYg5dB3Jjj6NYhFpphGCdW3BqWbBkfatqeHeGX3xpWIZUt4FVkV5yfXB3bnRrX6xjgV+Ie1aEapSSWnFVenBIVViKmIp2e3tniIehmaqWs596iZKjlHuFbIiMc3q3boqXimWYh2lwe3lecnZtd4NxgHh7nHh/XYtrY21ydZp9in15fX1+kWxwanN4nIiCdXyLgKFueIZ5hYqjl6eoqpR/io5emIh6d3mJdoKrZ4yHnW2ZkHNtfX1+c4d6a3eTfXmQjJNqboxianprdo+Ghm9zeHNjiGdnhHGPhneMbZN8WYV3dnSJgoCekqCVnpdzkHljl3yEbYWCeIy1boGTj2mehnV2hXZvc4iFeotvfHt9moyCcnp3bWRyaHZ1e29oamlzZ2tsYZHNfpqtmH9tcmV9cHeFaHdvZ2xfgGV+fHpvWZHRg5Cgi5Sdlohsa2xxZHh3YWplcWJ5cmFxiF9ofnhseH53cn96Z3lfeYN/YpGDk4KEeGKMdVtolG6KeWt0hnNvh35rmWEVBQEAAAAA"
                 },
                 {
                   "type": "file",
